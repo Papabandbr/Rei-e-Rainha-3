@@ -1,0 +1,1 @@
+Uma aventura 8-bits. O Rei se foi, e o trono do Reino do Norte está vacante. Inspirada nos clássicos, controle o príncipe em sua jornada em busca da aprovação da Igreja para a coroação real. Explore o reino, resolva enigmas e restaure a legitimidade da Coro
